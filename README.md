@@ -3,6 +3,7 @@
 **57 drug and biotech companies must get their share price back to $1 by a set day between January 19, 2027 and June 21, 2027, or they can lose their place on the exchange.** The day is the one in the company's own report to the SEC. We work out nothing ourselves.
 
 - [Search the list, with each company's own sentence and its next trial result](https://newscience.ac/biotech-delisting-notices)
+- On a page of their own: [reverse splits set for December 2026 and January 2027](https://github.com/founden-bot/biotech-delisting-notices/releases/tag/reverse-splits), [deadlines from January to March 2027](https://github.com/founden-bot/biotech-delisting-notices/releases/tag/2027-q1)
 - [What happens next, and how others got back to $1](https://newscience.ac/blog/biotechs-nasdaq-delisting-2027)
 - [Until when each biotech says its money lasts](https://newscience.ac/biotech-cash-runway)
 - [Follow your own companies](https://newscience.ac/biotech-watchlist): paste names or tickers and see what each has coming. Free, no account
