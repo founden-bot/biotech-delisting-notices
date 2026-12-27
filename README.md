@@ -7,6 +7,7 @@
 - [What happens next, and how others got back to $1](https://newscience.ac/blog/biotechs-nasdaq-delisting-2027)
 - [Until when each biotech says its money lasts](https://newscience.ac/biotech-cash-runway)
 - [Follow your own companies](https://newscience.ac/biotech-watchlist): paste names or tickers and see what each has coming. Free, no account
+- [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 - [CSV](biotech-delisting-notices.csv): the day, the sentence, any reverse split and the sources
 
 As of December 27, 2026. Nasdaq sends a notice once a share has closed below $1 for 30 trading days in a row, and gives 180 days. The share must then close at $1 or more on at least 10 trading days in a row. A company that is not here has no open notice of this kind that we found.
