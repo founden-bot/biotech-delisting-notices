@@ -10,7 +10,7 @@
 - [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 - [CSV](biotech-delisting-notices.csv): the day, the sentence, any reverse split and the sources
 
-As of December 28, 2026. Nasdaq sends a notice once a share has closed below $1 for 30 trading days in a row, and gives 180 days. The share must then close at $1 or more on at least 10 trading days in a row. A company that is not here has no open notice of this kind that we found.
+As of December 30, 2026. Nasdaq sends a notice once a share has closed below $1 for 30 trading days in a row, and gives 180 days. The share must then close at $1 or more on at least 10 trading days in a row. A company that is not here has no open notice of this kind that we found.
 
 ## January 2027: 8 companies
 
@@ -18,7 +18,7 @@ As of December 28, 2026. Nasdaq sends a notice once a share has closed below $1 
 - **[Invivyd (IVVD)](https://newscience.ac/biotech-delisting-notices#invivyd)**: until January 19, 2027, first 180 days ([report of July 24, 2026](https://www.sec.gov/Archives/edgar/data/1832038/000119312526316066/ivvd-20260723.htm)).
 - **[Oncolytics Biotech (ONCY)](https://newscience.ac/biotech-delisting-notices#oncolytics-biotech)**: until January 19, 2027, first 180 days ([report of July 24, 2026](https://www.sec.gov/Archives/edgar/data/1129928/000112992826000047/oncy-20260720.htm)).
 - **[Context Therapeutics (CNTX)](https://newscience.ac/biotech-delisting-notices#context-therapeutics)**: until January 25, 2027, first 180 days ([report of July 31, 2026](https://www.sec.gov/Archives/edgar/data/1842952/000162828026051399/cntx-20260729.htm)). Reverse split: shareholders vote on January 19, 2027 on turning 5 to 100 shares into 1.
-- **[MIRA Pharmaceuticals (MIRA)](https://newscience.ac/biotech-delisting-notices#mira-pharmaceuticals)**: until January 25, 2027, first 180 days ([report of July 31, 2026](https://www.sec.gov/Archives/edgar/data/1904286/000149315226035665/form8-k.htm)). Reverse split: 60 shares become 1, set for December 28, 2026.
+- **[MIRA Pharmaceuticals (MIRA)](https://newscience.ac/biotech-delisting-notices#mira-pharmaceuticals)**: until January 25, 2027, first 180 days ([report of July 31, 2026](https://www.sec.gov/Archives/edgar/data/1904286/000149315226035665/form8-k.htm)). Reverse split: 60 shares become 1, took effect December 28, 2026.
 - **[Traws Pharma (TRAW)](https://newscience.ac/biotech-delisting-notices#traws-pharma)**: until January 25, 2027, first 180 days ([report of December 23, 2026](https://www.sec.gov/Archives/edgar/data/1130598/000110465926140285/tm2632384d1_8k.htm)). Reverse split: 15 shares become 1, set for December 28, 2026.
 - **[PDS Biotechnology (PDSB)](https://newscience.ac/biotech-delisting-notices#pds-biotechnology)**: until January 26, 2027, first 180 days ([report of July 31, 2026](https://www.sec.gov/Archives/edgar/data/1472091/000114036126030497/ef20079199_8k.htm)). Reverse split: shareholders approved one on December 22, 2026, of 10 to 35 shares into 1. That paper names no day.
 - **[Humacyte (HUMA)](https://newscience.ac/biotech-delisting-notices#humacyte)**: until January 27, 2027, first 180 days ([report of December 23, 2026](https://www.sec.gov/Archives/edgar/data/1818382/000119312526507401/huma-20261222.htm)).
